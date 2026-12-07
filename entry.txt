@@ -1,0 +1,1 @@
+This codebase has 14 ways to do the same thing and zero comments explaining why — it's not legacy code, it's an escape room with extra steps.
